@@ -1,0 +1,2 @@
+# ki
+ai assistent
