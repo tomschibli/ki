@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blade & Style Barbershop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">Blade <span>&</span> Style</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Galerie</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+    <a href="#booking" class="btn-nav">Termin buchen</a>
+    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Premium Barbershop</p>
+      <h1>Dein Stil.<br>Unser Handwerk.</h1>
+      <p class="hero-sub">Klassische Schnitte, moderne Pflege &mdash; für den Mann der Ansprüche hat.</p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn-primary">Jetzt Termin buchen</a>
+        <a href="#services" class="btn-secondary">Unsere Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat">
+      <span class="stat-number">12+</span>
+      <span class="stat-label">Jahre Erfahrung</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">5000+</span>
+      <span class="stat-label">Zufriedene Kunden</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">4</span>
+      <span class="stat-label">Experten Barber</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">4.9★</span>
+      <span class="stat-label">Google Bewertung</span>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Was wir anbieten</p>
+        <h2>Unsere Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✂</div>
+          <h3>Haarschnitt</h3>
+          <p>Klassisch oder modern – wir schneiden nach deinen Wünschen, mit Beratung inklusive.</p>
+          <div class="service-price">ab 25 €</div>
+        </div>
+        <div class="service-card featured">
+          <div class="service-badge">Beliebt</div>
+          <div class="service-icon">🪒</div>
+          <h3>Rasur & Bartpflege</h3>
+          <p>Heißes Tuch, Rasiermesser, Balsam – das volle traditionelle Barbershop-Erlebnis.</p>
+          <div class="service-price">ab 30 €</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💈</div>
+          <h3>Kombi-Paket</h3>
+          <p>Haarschnitt und Bartpflege in einem – spare Zeit und gönn dir das komplette Paket.</p>
+          <div class="service-price">ab 50 €</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👦</div>
+          <h3>Kinder-Schnitt</h3>
+          <p>Professionell und geduldig – für die kleinen Herren bis 12 Jahre.</p>
+          <div class="service-price">ab 18 €</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💆</div>
+          <h3>Kopfmassage</h3>
+          <p>Entspannende Kopfmassage mit Pflegeölen – perfekte Ergänzung zu jedem Service.</p>
+          <div class="service-price">ab 15 €</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Haar-Färbung</h3>
+          <p>Graukaschierung oder komplette Färbung – diskret und professionell durchgeführt.</p>
+          <div class="service-price">ab 40 €</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Unsere Arbeit</p>
+        <h2>Galerie</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" style="background-color:#1a1a1a">
+          <div class="gallery-placeholder">
+            <span>✂</span>
+            <p>Fade Cut</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background-color:#2a1f1a">
+          <div class="gallery-placeholder">
+            <span>🪒</span>
+            <p>Classic Shave</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background-color:#1a1f2a">
+          <div class="gallery-placeholder">
+            <span>💈</span>
+            <p>Beard Styling</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background-color:#1f2a1a">
+          <div class="gallery-placeholder">
+            <span>✨</span>
+            <p>Textured Top</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background-color:#2a1a2a">
+          <div class="gallery-placeholder">
+            <span>💇</span>
+            <p>Skin Fade</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background-color:#2a2a1a">
+          <div class="gallery-placeholder">
+            <span>🎨</span>
+            <p>Hair Design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="team">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Unsere Experten</p>
+        <h2>Das Team</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">MK</div>
+          <h3>Marco Kovac</h3>
+          <p class="team-role">Inhaber & Head Barber</p>
+          <p class="team-bio">15 Jahre Erfahrung, spezialisiert auf klassische Schnitte und Heißrasur.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">AH</div>
+          <h3>Ali Hassan</h3>
+          <p class="team-role">Senior Barber</p>
+          <p class="team-bio">Meister des Fades und modernen Designs – immer am Puls der Zeit.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">LB</div>
+          <h3>Leon Beck</h3>
+          <p class="team-role">Barber</p>
+          <p class="team-bio">Leidenschaftlicher Bartpflege-Experte mit einem Auge für Details.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">JM</div>
+          <h3>Jonas Müller</h3>
+          <p class="team-role">Junior Barber</p>
+          <p class="team-bio">Frisch ausgebildet, voller Energie und immer auf dem neuesten Stand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="booking">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-label">Einfach & schnell</p>
+        <h2>Termin buchen</h2>
+      </div>
+      <form class="booking-form" onsubmit="handleBooking(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Dein Name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" placeholder="+49 123 456789" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="service">Service</label>
+            <select id="service" required>
+              <option value="">Bitte wählen...</option>
+              <option>Haarschnitt (ab 25 €)</option>
+              <option>Rasur & Bartpflege (ab 30 €)</option>
+              <option>Kombi-Paket (ab 50 €)</option>
+              <option>Kinder-Schnitt (ab 18 €)</option>
+              <option>Kopfmassage (ab 15 €)</option>
+              <option>Haar-Färbung (ab 40 €)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="barber">Barber (optional)</label>
+            <select id="barber">
+              <option value="">Keine Präferenz</option>
+              <option>Marco Kovac</option>
+              <option>Ali Hassan</option>
+              <option>Leon Beck</option>
+              <option>Jonas Müller</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Datum</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Uhrzeit</label>
+            <select id="time" required>
+              <option value="">Bitte wählen...</option>
+              <option>09:00</option>
+              <option>09:30</option>
+              <option>10:00</option>
+              <option>10:30</option>
+              <option>11:00</option>
+              <option>11:30</option>
+              <option>12:00</option>
+              <option>14:00</option>
+              <option>14:30</option>
+              <option>15:00</option>
+              <option>15:30</option>
+              <option>16:00</option>
+              <option>16:30</option>
+              <option>17:00</option>
+              <option>17:30</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Termin anfragen</button>
+      </form>
+      <div id="booking-success" class="booking-success" style="display:none">
+        <span>&#10003;</span> Danke! Wir melden uns in Kürze zur Bestätigung.
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Wo wir sind</p>
+        <h2>Kontakt & Öffnungszeiten</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Adresse</h4>
+              <p>Hauptstraße 42<br>10115 Berlin</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Telefon</h4>
+              <p>+49 30 123 456 78</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <h4>E-Mail</h4>
+              <p>info@blade-and-style.de</p>
+            </div>
+          </div>
+        </div>
+        <div class="opening-hours">
+          <h3>Öffnungszeiten</h3>
+          <table>
+            <tr><td>Montag</td><td>Geschlossen</td></tr>
+            <tr><td>Dienstag – Freitag</td><td>09:00 – 19:00</td></tr>
+            <tr><td>Samstag</td><td>09:00 – 18:00</td></tr>
+            <tr><td>Sonntag</td><td>Geschlossen</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">Blade <span>&</span> Style</div>
+      <p class="footer-copy">&copy; 2026 Blade & Style Barbershop &mdash; Alle Rechte vorbehalten</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">&#9711;</a>
+        <a href="#" aria-label="Facebook">&#9711;</a>
+        <a href="#" aria-label="TikTok">&#9711;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
